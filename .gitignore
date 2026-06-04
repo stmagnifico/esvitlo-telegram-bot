@@ -1,0 +1,8 @@
+node_modules/
+dist/
+function.zip
+.env
+deploy.env
+*.local
+.DS_Store
+firmware/esvitlo_sensor/config.h
