@@ -1,17 +1,8 @@
 {
-  "name": "esvitlobot_aws",
+  "name": "esvitlo-telegram-bot",
   "version": "1.0.0",
-  "description": "",
-  "type": "module",
-  "main": "index.js",
+  "private": true,
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "ramda": "^0.28.0",
-    "telegraf": "^4.11.2",
-    "uuid": "^9.0.0"
+    "deploy": "./scripts/deploy-lambda.sh"
   }
 }
